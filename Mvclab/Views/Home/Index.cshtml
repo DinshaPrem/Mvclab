@@ -1,0 +1,27 @@
+﻿@model List<Mvclab.Models.Entities.Product>
+
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h2 class="text-center">Products List</h2>
+
+<table class="table table-bordered table-striped mt-4">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.ID</td>
+                <td>@p.Name</td>
+                <td>@p.Price</td>
+            </tr>
+        }
+    </tbody>
+</table>

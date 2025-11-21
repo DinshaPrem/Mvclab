@@ -1,0 +1,11 @@
+﻿@model Mvclab.Models.Entities.Product
+
+<h2>Product Details</h2>
+
+<ul class="list-group">
+    <li class="list-group-item"><strong>Id:</strong> @Model.Id</li>
+    <li class="list-group-item"><strong>Name:</strong> @Model.Name</li>
+    <li class="list-group-item"><strong>Price:</strong> @Model.Price.ToString("0.00")</li>
+</ul>
+
+<a href="@Url.Action("Index", "Products")" class="btn btn-primary mt-3">Back</a>
